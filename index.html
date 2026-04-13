@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Jota Nails — Salón de belleza especializado en estética de uñas en El Tesoro, Maldonado, Uruguay. Soft gel, semi permanente, pies y esmaltado tradicional."
+    />
+    <meta name="keywords" content="jota nails, uñas, soft gel, semi permanente, estética, maldonado, uruguay, el tesoro" />
+    <meta property="og:title" content="Jota Nails | Salón de Belleza" />
+    <meta property="og:description" content="Detalles que definen tu esencia. Especialistas en estética de uñas en Maldonado, Uruguay." />
+    <meta property="og:type" content="website" />
+    <title>Jota Nails | Salón de Belleza</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&family=Meow+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+
+    <!-- ═══════════════════════════════════════
+         NAVBAR
+    ═══════════════════════════════════════ -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar__inner">
+
+        <a href="#inicio" class="navbar__logo">
+          <img src="img/logo.png" alt="Jota Nails" />
+        </a>
+
+        <nav class="navbar__nav" id="navMenu" role="navigation">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <button
+          class="navbar__hamburger"
+          id="hamburger"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ═══════════════════════════════════════
+           HERO / INICIO
+      ═══════════════════════════════════════ -->
+      <section class="hero" id="inicio">
+
+        <video
+          class="hero__bg-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          aria-hidden="true"
+        >
+          <source src="img/video.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__overlay" aria-hidden="true"></div>
+
+        <div class="container hero__inner">
+          <div class="hero__content fade-in">
+            <h1 class="hero__title">
+              <span class="hero__title--jota">Jota</span>
+              <span class="hero__title--nails">Nails</span>
+            </h1>
+            <p class="hero__subtitle">Salón de belleza</p>
+            <p class="hero__slogan">Detalles que definen tu esencia</p>
+            <div class="hero__actions">
+              <a href="#servicios" class="btn btn--white btn--lg">
+                <i data-lucide="sparkles"></i>
+                Ver Servicios
+              </a>
+              <a href="#contacto" class="btn btn--ghost btn--lg">
+                Contactanos
+                <i data-lucide="arrow-down"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ═══════════════════════════════════════
+           SERVICIOS
+      ═══════════════════════════════════════ -->
+      <section class="section services" id="servicios">
+        <div class="container">
+
+          <div class="section__header fade-in">
+            <span class="section__tag">Lo que ofrecemos</span>
+            <h2 class="section__title">Nuestros Servicios</h2>
+            <p class="section__subtitle">
+              Técnicas profesionales con los mejores productos del mercado para un resultado que dura.
+            </p>
+          </div>
+
+          <div class="services__grid fade-in">
+
+            <div class="service-card" data-service="softgel" role="button" tabindex="0" aria-haspopup="dialog">
+              <div class="service-card__icon"><i data-lucide="gem"></i></div>
+              <h4>Soft Gel</h4>
+              <p>Extensiones y recubrimientos de larga duración con gel flexible y resistente.</p>
+              <span class="service-card__more">Ver más <i data-lucide="arrow-right"></i></span>
+            </div>
+
+            <div class="service-card" data-service="semipermanente" role="button" tabindex="0" aria-haspopup="dialog">
+              <div class="service-card__icon"><i data-lucide="sparkles"></i></div>
+              <h4>Semi Permanente</h4>
+              <p>Esmalte de larga duración curado con lámpara UV. Hasta 3 semanas sin astillarse.</p>
+              <span class="service-card__more">Ver más <i data-lucide="arrow-right"></i></span>
+            </div>
+
+            <div class="service-card" data-service="pies" role="button" tabindex="0" aria-haspopup="dialog">
+              <div class="service-card__icon"><i data-lucide="heart"></i></div>
+              <h4>Pies</h4>
+              <p>Tratamiento completo de cuidado y embellecimiento para tus pies.</p>
+              <span class="service-card__more">Ver más <i data-lucide="arrow-right"></i></span>
+            </div>
+
+            <div class="service-card" data-service="tradicional" role="button" tabindex="0" aria-haspopup="dialog">
+              <div class="service-card__icon"><i data-lucide="paintbrush"></i></div>
+              <h4>Tradicional</h4>
+              <p>Esmaltado clásico con acabado perfecto. Rápido, económico y elegante.</p>
+              <span class="service-card__more">Ver más <i data-lucide="arrow-right"></i></span>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+           PORTFOLIO / GALERÍA DE TRABAJOS
+      ═══════════════════════════════════════ -->
+      <section class="section portfolio" id="portfolio">
+        <div class="container">
+
+          <div class="section__header fade-in">
+            <span class="section__tag">Nuestro trabajo</span>
+            <h2 class="section__title">Galería de Trabajos</h2>
+            <p class="section__subtitle">
+              Algunos de nuestros diseños y técnicas más destacados.
+            </p>
+          </div>
+
+          <div class="gallery-carousel fade-in" id="galleryCarousel">
+            <div class="gallery-carousel__window">
+              <div class="gallery-carousel__track" id="galleryTrack">
+
+                <div class="gallery-slide">
+                  <img src="img/softGel.jpg" alt="Soft Gel" loading="lazy" />
+                  <div class="gallery-slide__caption">Soft Gel</div>
+                </div>
+                <div class="gallery-slide">
+                  <img src="img/semiPermanente.jpg" alt="Semi Permanente" loading="lazy" />
+                  <div class="gallery-slide__caption">Semi Permanente</div>
+                </div>
+                <div class="gallery-slide">
+                  <img src="img/trabajos.jpg" alt="Trabajos realizados" loading="lazy" />
+                </div>
+                <div class="gallery-slide">
+                  <img src="img/trabajos2.jpg" alt="Trabajos realizados" loading="lazy" />
+                </div>
+                <div class="gallery-slide">
+                  <img src="img/trabajos3.jpg" alt="Trabajos realizados" loading="lazy" />
+                </div>
+                <div class="gallery-slide">
+                  <img src="img/trabajos4.jpg" alt="Trabajos realizados" loading="lazy" />
+                </div>
+                <div class="gallery-slide">
+                  <img src="img/trabajos5.jpg" alt="Trabajos realizados" loading="lazy" />
+                </div>
+
+              </div>
+            </div>
+
+            <button
+              class="gallery-carousel__btn gallery-carousel__btn--prev"
+              id="galleryPrev"
+              aria-label="Foto anterior"
+            >
+              <i data-lucide="chevron-left"></i>
+            </button>
+            <button
+              class="gallery-carousel__btn gallery-carousel__btn--next"
+              id="galleryNext"
+              aria-label="Foto siguiente"
+            >
+              <i data-lucide="chevron-right"></i>
+            </button>
+
+            <div class="gallery-carousel__dots" id="galleryDots">
+              <button class="gallery-carousel__dot active" aria-label="Foto 1"></button>
+              <button class="gallery-carousel__dot" aria-label="Foto 2"></button>
+              <button class="gallery-carousel__dot" aria-label="Foto 3"></button>
+              <button class="gallery-carousel__dot" aria-label="Foto 4"></button>
+              <button class="gallery-carousel__dot" aria-label="Foto 5"></button>
+              <button class="gallery-carousel__dot" aria-label="Foto 6"></button>
+              <button class="gallery-carousel__dot" aria-label="Foto 7"></button>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+           NOSOTROS
+      ═══════════════════════════════════════ -->
+      <section class="section about" id="nosotros">
+        <div class="container about__inner">
+
+          <div class="about__photo-col fade-in">
+            <div class="about__photo-frame">
+              <img src="img/juli.png" alt="Julieta Garcia" />
+            </div>
+          </div>
+
+          <div class="about__text fade-in">
+            <span class="section__tag">Quiénes somos</span>
+            <h2 class="section__title">Julieta Garcia</h2>
+            <p>
+              Soy especialista en estética de uñas con más de 6 años de experiencia
+              en la zona este de Uruguay. Mi pasión por el detalle y el diseño me llevaron
+              a formarme en las técnicas más modernas del sector: soft gel, semi permanente
+              y nail art personalizado.
+            </p>
+            <p>
+              Cada servicio es para mí una oportunidad de resaltar la personalidad y
+              esencia de quien tengo enfrente. Trabajo con los mejores productos del mercado
+              para garantizar resultados durables, seguros y que superen tus expectativas.
+            </p>
+
+            <div class="about__values">
+              <div class="about__value">
+                <i data-lucide="target"></i>
+                <div>
+                  <strong>Precisión en cada detalle</strong>
+                  <span>Cada uña es tratada con el máximo cuidado y atención.</span>
+                </div>
+              </div>
+              <div class="about__value">
+                <i data-lucide="palette"></i>
+                <div>
+                  <strong>Creatividad y diseño</strong>
+                  <span>Diseños únicos adaptados a tu estilo y personalidad.</span>
+                </div>
+              </div>
+              <div class="about__value">
+                <i data-lucide="shield-check"></i>
+                <div>
+                  <strong>Productos de calidad</strong>
+                  <span>Solo utilizamos productos certificados y seguros para tu salud.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════
+           CONTACTO
+      ═══════════════════════════════════════ -->
+      <section class="section contact" id="contacto">
+        <div class="container">
+
+          <div class="section__header fade-in">
+            <span class="section__tag">Hablemos</span>
+            <h2 class="section__title">Contacto</h2>
+            <p class="section__subtitle">
+              ¿Lista para tu próxima cita? Escribinos y reservá tu turno.
+            </p>
+          </div>
+
+          <div class="contact__inner fade-in">
+
+            <!-- Row 1: Botones de acción rápida -->
+            <div class="contact__actions">
+
+              <a
+                href="https://wa.me/59891000350"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card contact-card--wpp"
+              >
+                <div class="contact-card__icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </div>
+                <span class="contact-card__label">WhatsApp</span>
+                <span class="contact-card__value">091 000 350</span>
+              </a>
+
+              <a href="tel:+59891000350" class="contact-card contact-card--phone">
+                <div class="contact-card__icon"><i data-lucide="phone"></i></div>
+                <span class="contact-card__label">Llamadas</span>
+                <span class="contact-card__value">091 000 350</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/jotanails.uy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card contact-card--instagram"
+              >
+                <div class="contact-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </div>
+                <span class="contact-card__label">Instagram</span>
+                <span class="contact-card__value">@jotanails.uy</span>
+              </a>
+
+              <a href="#contacto-mapa" class="contact-card contact-card--location">
+                <div class="contact-card__icon"><i data-lucide="map-pin"></i></div>
+                <span class="contact-card__label">Dirección</span>
+                <span class="contact-card__value">Las Corvinas 1840, El Tesoro, Maldonado</span>
+              </a>
+
+            </div><!-- /contact__actions -->
+
+            <!-- Row 2: Horarios -->
+            <div class="contact__hours-row">
+              <div class="contact__hours-title">
+                <i data-lucide="clock"></i>
+                <h3>Horarios de Atención</h3>
+              </div>
+              <div class="contact__schedule">
+                <div class="contact__schedule-item">
+                  <span class="contact__day">Sábados y Domingos</span>
+                  <span class="contact__time">Solo con cita previa</span>
+                </div>
+              </div>
+            </div><!-- /contact__hours-row -->
+
+            <!-- Row 3: Mapa -->
+            <div class="contact__map-row" id="contacto-mapa">
+              <iframe
+                src="https://maps.google.com/maps?q=Las+Corvinas+1840,+El+Tesoro,+Maldonado,+Uruguay&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Ubicación Jota Nails"
+              ></iframe>
+            </div><!-- /contact__map-row -->
+
+          </div><!-- /contact__inner -->
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ═══════════════════════════════════════
+         FOOTER
+    ═══════════════════════════════════════ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+
+        <div class="footer__brand">
+          <a href="#inicio" class="footer__logo">
+            <img src="img/logo.png" alt="Jota Nails" />
+          </a>
+          <div class="footer__brand-text">
+            <span class="footer__brand-name">Jota Nails</span>
+            <span class="footer__brand-slogan">Detalles que definen tu esencia</span>
+          </div>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navegación del pie de página">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+      </div>
+      <div class="container footer__copy-row">
+        <p>© 2026 Jota Nails. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════
+         BOTÓN FLOTANTE WHATSAPP
+    ═══════════════════════════════════════ -->
+    <a
+      href="https://wa.me/59891000350"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-wpp"
+      aria-label="Contactar por WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- ═══════════════════════════════════════
+         MODALES DE SERVICIOS
+    ═══════════════════════════════════════ -->
+
+    <!-- Modal: Soft Gel -->
+    <div class="modal-overlay" id="modal-softgel" role="dialog" aria-modal="true" aria-labelledby="modal-softgel-title">
+      <div class="modal">
+        <button class="modal__close" aria-label="Cerrar modal">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="modal__icon"><i data-lucide="gem"></i></div>
+        <h3 class="modal__title" id="modal-softgel-title">Soft Gel</h3>
+        <div class="modal__body">
+          <p>El <strong>Soft Gel</strong> es una técnica de extensión y recubrimiento que utiliza un gel flexible y muy resistente, que se adhiere perfectamente a la uña natural sin dañarla.</p>
+          <p>Aporta longitud y forma a las uñas con un acabado perfectamente liso y brillante. Su fórmula flexible reduce el riesgo de rotura y permite el crecimiento natural sin levantar.</p>
+          <h4>¿Qué incluye?</h4>
+          <ul>
+            <li>Preparación y limpieza de la uña natural</li>
+            <li>Aplicación de base y primer</li>
+            <li>Construcción y moldeado con soft gel</li>
+            <li>Limado, pulido y sellado final</li>
+            <li>Hidratación de cutículas</li>
+          </ul>
+          <h4>Duración estimada</h4>
+          <p>Entre <strong>3 y 4 semanas</strong> según el cuidado y el crecimiento de la uña natural.</p>
+        </div>
+        <a
+          href="https://wa.me/59891000350?text=Hola!%20Quisiera%20consultar%20sobre%20el%20servicio%20de%20Soft%20Gel."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="modal__cta"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar
+        </a>
+      </div>
+    </div>
+
+    <!-- Modal: Semi Permanente -->
+    <div class="modal-overlay" id="modal-semipermanente" role="dialog" aria-modal="true" aria-labelledby="modal-semi-title">
+      <div class="modal">
+        <button class="modal__close" aria-label="Cerrar modal">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="modal__icon"><i data-lucide="sparkles"></i></div>
+        <h3 class="modal__title" id="modal-semi-title">Semi Permanente</h3>
+        <div class="modal__body">
+          <p>El <strong>esmaltado semi permanente</strong> es la solución perfecta para quienes desean un color uniforme y brillante que se mantenga impecable semana tras semana.</p>
+          <p>Se aplica en capas finas y se cura con lámpara UV/LED, logrando un acabado duro que no astilla, no se raya y mantiene el brillo desde el primer hasta el último día.</p>
+          <h4>¿Qué incluye?</h4>
+          <ul>
+            <li>Preparación y limado de la uña natural</li>
+            <li>Remoción de cutículas</li>
+            <li>Aplicación de base, color y top coat</li>
+            <li>Curado con lámpara UV/LED</li>
+            <li>Hidratación final de cutículas</li>
+          </ul>
+          <h4>Duración estimada</h4>
+          <p>Hasta <strong>3 semanas</strong> sin astillarse ni perder el brillo.</p>
+        </div>
+        <a
+          href="https://wa.me/59891000350?text=Hola!%20Quisiera%20consultar%20sobre%20el%20servicio%20de%20Semi%20Permanente."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="modal__cta"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar
+        </a>
+      </div>
+    </div>
+
+    <!-- Modal: Pies -->
+    <div class="modal-overlay" id="modal-pies" role="dialog" aria-modal="true" aria-labelledby="modal-pies-title">
+      <div class="modal">
+        <button class="modal__close" aria-label="Cerrar modal">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="modal__icon"><i data-lucide="heart"></i></div>
+        <h3 class="modal__title" id="modal-pies-title">Pies</h3>
+        <div class="modal__body">
+          <p>El <strong>servicio de pies</strong> incluye un tratamiento integral de cuidado y embellecimiento para que luzcan perfectos en todo momento del año.</p>
+          <p>Combinamos técnicas de remoción, exfoliación e hidratación profunda con esmaltado para un resultado impecable y duradero.</p>
+          <h4>¿Qué incluye?</h4>
+          <ul>
+            <li>Limado y moldeado de uñas</li>
+            <li>Remoción de cutículas</li>
+            <li>Exfoliación y remoción de durezas</li>
+            <li>Hidratación profunda</li>
+            <li>Esmaltado a elección (tradicional o semi permanente)</li>
+          </ul>
+          <h4>Duración estimada del esmaltado</h4>
+          <p><strong>2 a 3 semanas</strong> con el cuidado adecuado.</p>
+        </div>
+        <a
+          href="https://wa.me/59891000350?text=Hola!%20Quisiera%20consultar%20sobre%20el%20servicio%20de%20Pies."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="modal__cta"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar
+        </a>
+      </div>
+    </div>
+
+    <!-- Modal: Tradicional -->
+    <div class="modal-overlay" id="modal-tradicional" role="dialog" aria-modal="true" aria-labelledby="modal-trad-title">
+      <div class="modal">
+        <button class="modal__close" aria-label="Cerrar modal">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="modal__icon"><i data-lucide="paintbrush"></i></div>
+        <h3 class="modal__title" id="modal-trad-title">Tradicional</h3>
+        <div class="modal__body">
+          <p>El <strong>esmaltado tradicional</strong> es la técnica clásica de toda la vida, renovada con los mejores productos del mercado. Perfecta para quienes prefieren cambiar de color frecuentemente.</p>
+          <p>Seca al natural, sin necesidad de lámpara. Rápido, accesible y con un acabado elegante que realza cualquier look.</p>
+          <h4>¿Qué incluye?</h4>
+          <ul>
+            <li>Preparación y limado de la uña</li>
+            <li>Remoción de cutículas</li>
+            <li>Aplicación de base, dos capas de esmalte y top coat</li>
+            <li>Secado natural</li>
+            <li>Hidratación de cutículas</li>
+          </ul>
+          <h4>Duración estimada</h4>
+          <p><strong>5 a 7 días</strong> con el cuidado adecuado.</p>
+        </div>
+        <a
+          href="https://wa.me/59891000350?text=Hola!%20Quisiera%20consultar%20sobre%20el%20esmaltado%20Tradicional."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="modal__cta"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar
+        </a>
+      </div>
+    </div>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+
+  </body>
+</html>
